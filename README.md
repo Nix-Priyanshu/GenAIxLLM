@@ -3,6 +3,8 @@
 Original dataset docs (README, data dictionary, ZIP schema, changelog, validator)
 are kept under `dataset_docs/` for reference.
 
+<img width="4268" height="4504" alt="nix-priyanshu-genaixllm-diagram" src="https://github.com/user-attachments/assets/43ace5fd-e6d9-4ba4-a14d-6c2569624904" />
+
 ## Setup
 ```bash
 pip install -r requirements.txt
